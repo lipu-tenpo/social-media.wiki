@@ -61,6 +61,18 @@ note 2: the Facebook page does not use a password, ask @alifeee to add you as an
 
 ## making posts
 
+see above for a list of all channels, but social media posts can be made to:
+
+- [ ] Facebook page [all posts]
+- [ ] Facebook page (repost) [all posts]
+- [ ] Mastodon [all posts]
+- [ ] Patreon [important posts (issue release etc)]
+- [ ] Discord [most posts]
+- [ ] Discord (ma pona) [important posts (issue release etc)]
+- [ ] Reddit (lipu tenpo) [most posts]
+- [ ] Reddit (toki pona) [most posts]
+- [ ] Telegram [important posts (issue release etc)]
+
 ### writing guide
 
 - Write in first person, using “we/our” etc pronouns
@@ -85,9 +97,9 @@ note 2: the Facebook page does not use a password, ask @alifeee to add you as an
     https://linktr.ee/liputenpo
     ```
 
-## templates
+### templates
 
-### new issue release
+#### new issue release
 
 ```text
 The newest zine is here! nanpa
