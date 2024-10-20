@@ -24,6 +24,12 @@
 | [Telegram](https://t.me/kulupupitokipona) | posting location | active |
 | [Reddit (toki pona)](https://www.reddit.com/r/tokipona/) | posting location | active |
 | [Reddit (lipu tenpo)](https://www.reddit.com/r/liputenpo/) | posting location | active |
+| [Facebook page (toki pona)](https://www.facebook.com/groups/sitelen) | posting location | active |
+| [Discord (lipu tenpo)](https://discord.com/channels/795288348024373289/795288348746711082) | posting location | active |
+| [Discord (ma pona pi toki pona)](https://discord.com/channels/301377942062366741/301380012156911616) | posting location | active |
+| [Instagram](https://www.instagram.com/liputenpo/) | dedicated page | not active |
+| [Twitter](https://twitter.com/liputenpo) | dedicated page | not active |
+| [Newsletter](https://tinyletter.com/liputenpo) | newsletter | not active |
 
 list of channels with links and status
 list of channels with followers over time
