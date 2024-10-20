@@ -1,1 +1,18 @@
-Welcome to the social-media wiki!
+# lipu tenpo social media
+
+## to-do
+
+- [ ] ... ?
+
+## information
+
+common bits (profile pic, banner, RGB colours)
+list of channels with links and status
+list of channels with followers over time
+login details (password protected json file)
+# making posts
+writing guide style + formatting
+suffix
+images (link to images)
+## templates
+templates
