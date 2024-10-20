@@ -66,7 +66,7 @@ note 2: the Facebook page does not use a password, ask @alifeee to add you as an
 - Write in first person, using “we/our” etc pronouns
 - each magazine is called a "zine"
 - for formatting (per social media site), check previous posts to that site
-- try to use an image in the post (text posts are boring)
+- try to use an image in the post (text posts are boring) - see some folders of images [here (onedrive)](https://1drv.ms/f/s!AhbtNT9crY8rhZkD2q7FiYcObNKmvQ?e=4jb9sN) or [here (wiki)](https://commons.wikimedia.org/wiki/Category:Lipu_tenpo_illustrations) or [here (website github)](https://github.com/lipu-tenpo/liputenpo.org/tree/main/toki/images)
 - use the following as a suffix to some posts (if you feel like it)
 
     ```text
