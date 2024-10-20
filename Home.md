@@ -31,8 +31,20 @@
 | [Twitter](https://twitter.com/liputenpo) | dedicated page | not active |
 | [Newsletter](https://tinyletter.com/liputenpo) | newsletter | not active |
 
-list of channels with links and status
-list of channels with followers over time
+#### Follower tracking
+
+Occasionally when I see this, I click around and note down the numbers again (~ @alifeee)
+
+| Date               | Mastodon | Facebook | Patreon | Reddit | Twitter | Instagram | TinyLetter |
+| ------------------ | -------- | -------- | ------- | ------ | ------- | --------- | ---------- |
+| May 23, 2024       | 189      | 73/81    | 3       | 95     | 0       | 0         | 0          |
+| September 17, 2024 | 225      | 81/93    | 5       | 99     | 18      | 11        | 20         |
+| October 31, 2024   | 233      | 87/98    | 5       | 98     | 24      | 11        | 21         |
+| December 31, 2024  | 244      | 100/112  | 5       | 105    | 26      | 12        | 0          |
+| February 7, 2024   | 249      | 101/116  | 7       | 109    | 30      | 12        | 0          |
+| March 19, 2024     | 260      | 108/123  | 11      | 111    | 31      | -         | -          |
+| 2024-10-02         | 293      | 120/137  | 43      | 125    | -       | -         | -          |
+
 login details (password protected json file)
 # making posts
 writing guide style + formatting
