@@ -45,6 +45,20 @@ Occasionally when I see this, I click around and note down the numbers again (~ 
 | March 19, 2024     | 260      | 108/123  | 11      | 111    | 31      | -         | -          |
 | 2024-10-02         | 293      | 120/137  | 43      | 125    | -       | -         | -          |
 
+#### Logging on
+
+The passwords are stored (encrypted) in <https://github.com/lipu-tenpo/social-media/blob/main/bitwarden_encrypted_org_export_20241021003612.json>
+
+Ask @alifeee for the encryption password for that file.
+
+Export the file on `<https://vault.bitwarden.com/> > Admin Console > Settings > Export Vault`.
+
+Import the file on `<https://vault.bitwarden.com/> > Tools > Import data`.
+
+note 1: if you do not use Bitwarden, ask @alifeee for the passwords in plaintext
+
+note 2: the Facebook page does not use a password, ask @alifeee to add you as an admin
+
 login details (password protected json file)
 # making posts
 writing guide style + formatting
