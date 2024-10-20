@@ -6,6 +6,10 @@
 
 ## information
 
+logo + banner + summary + website + colours
+
+[!logo](https://raw.githubusercontent.com/lipu-tenpo/social-media/refs/heads/main/logo-transparent.png)
+
 common bits (profile pic, banner, RGB colours)
 list of channels with links and status
 list of channels with followers over time
