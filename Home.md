@@ -85,6 +85,37 @@ note 2: the Facebook page does not use a password, ask @alifeee to add you as an
     https://linktr.ee/liputenpo
     ```
 
-images (link to images)
 ## templates
-templates
+
+### new issue release
+
+```text
+The newest zine is here! nanpa
+!!!{{}}!!!
+is released today - download it on  
+https://!!!{{}}!!!  
+In this issue, read about  
+-  
+-  
+-  
+-  
+-  
+- and more!  
+Finally, as always, spend some time flicking through the puzzles, poems, and comics at the end of the issue. :)  
+
+//
+
+lipu sin li lon a! ni li nanpa
+!!!{{}}!!!
+. o kama jo e ona kepeken  
+https://!!!{{}}!!!  
+toki mute li lon lipu ni.  
+-  
+-  
+-  
+-  
+-  
+-  
+toki mute ante kin li lon. o lukin e ona ale.  
+kin la musi li lon. lipu o pona tawa sina.  
+```
