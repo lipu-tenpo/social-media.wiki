@@ -6,13 +6,11 @@
 
 ## information
 
-logo + banner + summary + website + colours
+[logo](https://github.com/lipu-tenpo/social-media/blob/main/logo-transparent.png) + [banner](https://github.com/lipu-tenpo/social-media/blob/main/header-image.png) + summary* + [website](https://linktr.ee/liputenpo) + colours**
 
-![logo](https://raw.githubusercontent.com/lipu-tenpo/social-media/refs/heads/main/logo-transparent.png)
+*: Regular community-created magazine written entirely in toki pona!
+*: (yellow) #FFFD96 (purple) #888BFF
 
-![header image showing many copies of the magazine](https://github.com/lipu-tenpo/social-media/blob/main/header-image.png?raw=true)
-
-common bits (profile pic, banner, RGB colours)
 list of channels with links and status
 list of channels with followers over time
 login details (password protected json file)
