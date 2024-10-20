@@ -59,10 +59,32 @@ note 1: if you do not use Bitwarden, ask @alifeee for the passwords in plaintext
 
 note 2: the Facebook page does not use a password, ask @alifeee to add you as an admin
 
-login details (password protected json file)
-# making posts
-writing guide style + formatting
-suffix
+## making posts
+
+### writing guide
+
+- Write in first person, using “we/our” etc pronouns
+- each magazine is called a "zine"
+- for formatting (per social media site), check previous posts to that site
+- try to use an image in the post (text posts are boring)
+- use the following as a suffix to some posts (if you feel like it)
+
+    ```text
+    lipu tenpo is a non-profit magazine written entirely in toki pona.  
+    See how you can help:  
+    https://discord.gg/ACpUCmVcNS  
+    lipu tenpo elsewhere on the web:  
+    https://linktr.ee/liputenpo
+    
+    //
+    
+    lipu tenpo li lipu kepeken toki pona taso. lipu tenpo li wile ala e mani.  
+    sina ken pana e pali sina:  
+    https://discord.gg/ACpUCmVcNS  
+    o lukin e ma linluwi mi ante:  
+    https://linktr.ee/liputenpo
+    ```
+
 images (link to images)
 ## templates
 templates
